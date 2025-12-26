@@ -1,0 +1,37 @@
+[
+  {
+    "institution": "University of Technology",
+    "program": "Bachelor of Science in Computer Science",
+    "startDate": "2019",
+    "endDate": "2023",
+    "location": "New York, USA",
+    "notes": [
+      "Specialized in Software Engineering and AI",
+      "Dean's List for Academic Excellence",
+      "Completed capstone project on Machine Learning"
+    ]
+  },
+  {
+    "institution": "Algorithmics Academy Online",
+    "program": "Full-Stack Web Development Bootcamp",
+    "startDate": "2023",
+    "endDate": "2024",
+    "location": "Online",
+    "notes": [
+      "Intensive 6-month program",
+      "Built 10+ real-world projects",
+      "Learned modern frameworks and best practices"
+    ]
+  },
+  {
+    "institution": "High School of Sciences",
+    "program": "High School Diploma - Science Track",
+    "startDate": "2016",
+    "endDate": "2019",
+    "location": "Boston, USA",
+    "notes": [
+      "Focus on Mathematics and Physics",
+      "Computer Science Club President"
+    ]
+  }
+]
